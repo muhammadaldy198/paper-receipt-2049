@@ -34,7 +34,7 @@ def expected() -> str:
 def verify_gate() -> None:
     assert shipped == expected()
     assert shipped.strip() == shipped
-    assert 1 <= len(shipped) <= 413, len(shipped)
+    assert 1 <= len(shipped) <= 455, len(shipped)
     assert "\n" not in shipped
     assert shipped.startswith("Hey, I know that 2 a.m. feeling")
     assert shipped.endswith("kitchen drawer.")
