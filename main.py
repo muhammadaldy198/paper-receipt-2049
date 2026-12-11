@@ -4,7 +4,7 @@
 from pathlib import Path
 
 ENTRY_TEXT = (
-    "Hey, I know that 2 a.m. feeling, refreshing your first coin as it falls until your thumb aches, then selling just to make the red numbers stop. I did exactly that in my kitchen, phone burning hot in my hand, and sold at the worst minute of the night. You weren't foolish; you were tired and scared at the same time. What I keep now is one plain rule: when a coin crashes, the phone goes in the kitchen drawer until morning. No decisions half-asleep. Put yours there tonight. We'll look in the morning, calm, and make a plan together."
+    "Hey, I know that 2 a.m. feeling, refreshing your first coin as it falls until your thumb aches, then selling just to make the red stop. I did that in my kitchen, phone hot in my hand, at the worst minute of the night. You weren't foolish. You were tired and scared at once. What I keep now is plain: when a coin crashes, the phone goes in the drawer until morning. No selling half-asleep. Tonight, your phone sleeps in the kitchen drawer."
 )
 
 
