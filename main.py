@@ -1,5 +1,9 @@
 # SPDX-License-Identifier: MIT
-"""Write the Letter Friend redo8 entry to /output/entry.txt."""
+"""Write the Letter Friend redo8 entry to /output/entry.txt.
+
+One short warm letter: the 2 a.m. refresh loop, selling half-asleep,
+then the kept lesson of the drawer until morning.
+"""
 
 from pathlib import Path
 
