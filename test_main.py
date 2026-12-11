@@ -48,6 +48,7 @@ def verify_lesson() -> None:
     assert "You weren't foolish" in shipped
     assert shipped.count("drawer") == 2
     assert "No selling half-asleep" in shipped
+    assert "when a coin crashes" in shipped
 
 
 def verify_load_bearing_pivot() -> None:
